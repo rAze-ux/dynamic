@@ -1,16 +1,16 @@
 {
   "name": "Island Topo",
-  "description": "3 темы: original, glass, glow",
+  "description": "Back to original v2.6",
   "packages": [
     {
       "id": "com.local.islandbreath",
       "name": "Island Topo",
-      "version": "4.8",
+      "version": "4.9",
       "author": "me",
       "section": "Island",
-      "description": "original: черный+линии, glass: полностью прозрачный, glow: переливается",
+      "description": "Back to original version",
       "file": "island.json",
-      "sha256": "193d1f5be8827893154088f8434a179306ef7e6c9e88502b8d3720c2460d18e8"
+      "sha256": "ef8855b032cca96d654074f52e93feb2d2198cbec406f3165b6bbae6c1140a49"
     }
   ]
 }
