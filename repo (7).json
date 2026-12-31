@@ -1,0 +1,16 @@
+{
+ "name": "Island Source",
+ "description": "Мои твики",
+ "packages": [
+  {
+   "id": "com.local.islandbreath",
+   "name": "Island Topo",
+   "version": "2.6",
+   "author": "me",
+   "section": "Island",
+   "description": "Текущие топографические линии в Dynamic Island",
+   "file": "island.json",
+   "sha256": "06c6943406cf75f12b1e4d7e59419dabcbfcf8afbbc832a68c013938dcaabca4"
+  }
+ ]
+}
