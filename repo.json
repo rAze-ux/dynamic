@@ -5,12 +5,12 @@
     {
       "id": "com.local.islandbreath",
       "name": "Island Topo",
-      "version": "4.7",
+      "version": "4.8",
       "author": "me",
       "section": "Island",
-      "description": "original: черный+линии везде, glass: прозрачный везде, glow: переливается везде",
+      "description": "original: черный+линии, glass: полностью прозрачный, glow: переливается",
       "file": "island.json",
-      "sha256": "aaeacff208edf3af62ff6ce8f2698acf1b9d6f0f045fc43927f563c0fc6003e3"
+      "sha256": "193d1f5be8827893154088f8434a179306ef7e6c9e88502b8d3720c2460d18e8"
     }
   ]
 }
