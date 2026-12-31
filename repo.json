@@ -1,16 +1,16 @@
 {
   "name": "Island Topo",
-  "description": "5 тем: original, glass (iOS 27), neon, gradient, minimal",
+  "description": "5 тем: original, glass, neon, gradient, minimal",
   "packages": [
     {
       "id": "com.local.islandbreath",
       "name": "Island Topo",
-      "version": "3.3",
+      "version": "3.4",
       "author": "me",
       "section": "Island",
       "description": "Топографические линии в Dynamic Island. 5 тем: original, glass, neon, gradient, minimal",
       "file": "island.json",
-      "sha256": "505ab157e22d064ceb2fc9d154b3f05cb8f0c1d0979c84d94cee62151ba399e6"
+      "sha256": "8e0986b77d92993d1fe2174b277d0dc2670889f8c4e54608b94686237f37e595"
     }
   ]
 }
