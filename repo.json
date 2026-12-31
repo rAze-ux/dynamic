@@ -5,12 +5,12 @@
     {
       "id": "com.local.islandbreath",
       "name": "Island Topo",
-      "version": "3.1",
+      "version": "3.2",
       "author": "me",
       "section": "Island",
       "description": "Топографические линии в Dynamic Island. 5 тем: original, glass, neon, gradient, minimal",
       "file": "island.json",
-      "sha256": "948aa6ac6514b6502934550cdfe525d76723f41df0c05c74974413f6630bd466"
+      "sha256": "f5dc972317451dbd6cc48a97271d5f9f59a0542644137280de019272ee28fdea"
     }
   ]
 }
