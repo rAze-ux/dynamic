@@ -9,7 +9,7 @@
     {
       "key": "theme",
       "title": "Тема",
-      "kind": "segmented",
+      "kind": "choice",
       "default": "original",
       "options": [
         "original",
