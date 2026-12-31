@@ -5,12 +5,12 @@
   {
    "id": "com.local.islandbreath",
    "name": "Island Topo",
-   "version": "2.1",
+   "version": "2.3",
    "author": "me",
    "section": "Island",
    "description": "Текущие топографические линии в Dynamic Island",
    "file": "island.json",
-   "sha256": "4bde5c9c9166507d085fd09ffa16cc1404776633562a779b78599c6a0026ea64"
+   "sha256": "591dd8df8f2d1aeac81e33a4ea9a1f13023451058cbc82260f81c8e67a586eff"
   }
  ]
 }
